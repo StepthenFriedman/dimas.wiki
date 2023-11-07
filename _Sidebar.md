@@ -1,3 +1,6 @@
+# [主页](https://github.com/StepthenFriedman/dimas/wiki)
+
+
 # [RE/SF:运行时错误](https://github.com/StepthenFriedman/dimas/wiki/RE:%E8%BF%90%E8%A1%8C%E6%97%B6%E9%94%99%E8%AF%AF)
 
 # [TLE:时间超限](https://github.com/StepthenFriedman/dimas/wiki/TLE:%E6%97%B6%E9%97%B4%E8%B6%85%E9%99%90)
