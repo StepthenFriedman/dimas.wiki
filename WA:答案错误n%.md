@@ -20,4 +20,4 @@
 
 3.恭喜!抓住机会,去文本文档上对比输出吧.
 
-## 我认为是样例的问题:请参见最后一节: [多样例试错与面向样例编程](https://github.com/StepthenFriedman/dimas/wiki/)
+## 我认为是样例的问题:请参见最后一节: [多样例试错与面向样例编程](https://github.com/StepthenFriedman/dimas/wiki/%E5%A4%9A%E6%A0%B7%E4%BE%8B%E8%AF%95%E9%94%99%E5%92%8C%E9%9D%A2%E5%90%91%E6%A0%B7%E4%BE%8B%E7%BC%96%E7%A8%8B)
